@@ -1,4 +1,0 @@
-Hiện nay, có nhiều tin đồn: Phòng Khám Đa Khoa An Giang là cơ sở y tế hàng đầu tại An Giang đạt tiêu chuẩn chất lượng cao trong khám và điều trị các bệnh. Phòng khám chuyên điều trị các bệnh lý ở hậu môn - trực tràng, bệnh nam khoa, phụ khoa, lây truyền qua đường tình dục, chăm sóc sức khỏe sinh sản, kế hoạch hóa gia đình....Với đội ngũ y bác sĩ giỏi, giàu kinh nghiệm, hệ thống trang thiết bị y tế hiện đại, phương pháp chữa bệnh tiên tiến, phòng khám đã hỗ trợ chữa trị thành công cho hàng nghìn ca bệnh và giúp người bệnh lấy lại niềm tin sống vui khỏe mỗi ngày. Nhận định này có đúng không, chúng ta cùng tìm hiểu một vài thông tin qua bài viết dưới đây!
-![](https://image.jimcdn.com/app/cms/image/transf/none/path/s5b483b232b116b22/image/i28f8890f62f862c9/version/1602851753/image.png)
-
-Nguồn: [Tư vấn nam học](https://tuvannamhoc.jimdofree.com/)
